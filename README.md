@@ -43,12 +43,12 @@ The scripts were tested with R 4.3.3. The published topic model was fitted with 
 | `departments.csv` | Departments of communication faculties | 301 (complete) | 301 |
 | `scholars_research_areas_sample.csv` | Self-reported research areas, without names or contact details | 400 | 2,102 |
 | `scholars_education_sample.csv` | Department of each degree. The three degrees were sampled separately, so rows do not describe the same person | 400 per degree | 2,102 |
-| `theses_sample.csv` | Bibliographic data of Turkish-language theses, without author and supervisor names | 4,000 | 11,171 (9,510 in the topic model) |
+| `theses_sample.csv` | Turkish-language theses: bibliographic data, keywords, and Turkish and English abstracts | 4,000 | 11,171 (9,510 in the topic model) |
 | `theses_spacy_parsed_sample.csv` | Nouns, adjectives and proper nouns in the abstracts of the sampled theses, with lemmas | 4,000 theses | 9,510 theses |
 | `stopwords_tr.csv` | Stopwords used in the topic model | complete | |
 | `published_topics.csv` | The 30 topics of the published model: label, proportion, top terms and FREX terms | complete | |
 
-Abstracts are not included. They can be read at the CoHE Thesis Centre by searching for the thesis number (`tez_no`).
+The thesis records are public at the CoHE Thesis Centre and can be looked up there by thesis number (`tez_no`).
 
 Sources: [CoHE statistics](https://istatistik.yok.gov.tr/) (faculties and departments), [CoHE Academic](https://akademik.yok.gov.tr/) (scholars), [CoHE Thesis Centre](https://tez.yok.gov.tr/UlusalTezMerkezi/) (theses).
 
