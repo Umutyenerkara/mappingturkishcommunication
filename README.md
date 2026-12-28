@@ -33,7 +33,7 @@ install.packages(c("tidyverse", "janitor", "cowplot", "ggrepel", "tidytext", "tm
                    "stm", "stminsights", "tidygraph", "huge", "furrr", "cld3"))
 ```
 
-The scripts were tested with R 4.3.3. The published topic model was fitted with stm 1.3.7.
+The scripts were tested on Linux with R 4.3.3. The published topic model was fitted with stm 1.3.7. Refitting it on the full corpus gave the same topics on Windows 11 with R 4.6.0 and these versions: stm 1.3.8, tidytext 0.4.3, tokenizers 0.3.0, stringi 1.8.7, stopwords 2.3, quanteda 4.4, cld3 1.6.2, tidyverse 2.0.0, dplyr 1.2.1, Matrix 1.7-5.
 
 ## Data
 
@@ -84,4 +84,4 @@ The networks in Figures 2 and 3 can be opened in Gephi with the files in `gephi/
 - Theses were limited to those written in institutes of social sciences (*Sosyal Bilimler Enstitüsü*). This excludes 59 of the 11,230 theses found.
 - OCR errors in the abstracts of older theses were corrected by hand before the analysis. This step is not scripted.
 - Abstracts were tokenised, lemmatised and tagged in Python with spaCy and a Turkish model (Altınok, 2023). The topic model script starts from that output.
-- Topic numbers and labels belong to the published model. A model fitted on the sample will have different topics. On the full corpus, `08_topic_model.R` gives the published topics on the authors' computer, but environments that tokenise a few words differently (for example "t.c" or "m.kemal") can change the result: in one test, Public Relations and Organizational Communication merged into a single topic and the topic numbers shifted. Use the published model, or match topics by their terms with `published_topics.csv`.
+- Topic numbers and labels belong to the published model. A model fitted on the sample will have different topics. When refitting on the full corpus, use a regular locale such as `en_US`: this gives the same 30 topics on Windows and Linux. Under the C or POSIX locale, common on Linux servers and in containers, words such as "t.c" and "m.kemal" are split at the period. In a test with that setting, Public Relations and Organizational Communication merged into a single topic and the topic numbers shifted. `published_topics.csv` can be used to match topics by their terms.
