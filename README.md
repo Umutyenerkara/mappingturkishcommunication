@@ -33,7 +33,7 @@ install.packages(c("tidyverse", "janitor", "cowplot", "ggrepel", "tidytext", "tm
                    "stm", "stminsights", "tidygraph", "huge", "furrr", "cld3"))
 ```
 
-The scripts were tested on Linux with R 4.3.3. The published topic model was fitted with stm 1.3.7. Refitting it on the full corpus gave the same topics on Windows 11 with R 4.6.0 and these versions: stm 1.3.8, tidytext 0.4.3, tokenizers 0.3.0, stringi 1.8.7, stopwords 2.3, quanteda 4.4, cld3 1.6.2, tidyverse 2.0.0, dplyr 1.2.1, Matrix 1.7-5.
+Scripts were tested on Windows 11 with R 4.6.0 and these package versions: stm 1.3.8, tidytext 0.4.3, tokenizers 0.3.0, stringi 1.8.7, stopwords 2.3, quanteda 4.4, cld3 1.6.2, tidyverse 2.0.0, dplyr 1.2.1, Matrix 1.7-5.
 
 ## Data
 
@@ -48,7 +48,7 @@ The scripts were tested on Linux with R 4.3.3. The published topic model was fit
 | `stopwords_tr.csv` | Stopwords used in the topic model | complete | |
 | `published_topics.csv` | The 30 topics of the published model: label, proportion, top terms and FREX terms | complete | |
 
-The thesis records are public at the CoHE Thesis Centre and can be looked up there by thesis number (`tez_no`).
+The thesis records are public at the CoHE Thesis Centre and tracked with thesis number (`tez_no`) and download links ('indirme_link'). 
 
 Sources: [CoHE statistics](https://istatistik.yok.gov.tr/) (faculties and departments), [CoHE Academic](https://akademik.yok.gov.tr/) (scholars), [CoHE Thesis Centre](https://tez.yok.gov.tr/UlusalTezMerkezi/) (theses).
 
@@ -106,17 +106,6 @@ The theses were found by searching the CoHE Thesis Centre by department (*ana bi
 | İletişim Araştırmaları Ana Bilim Dalı | 2 |
 | Radyo Televizyon ve Sinema Ana Sanat Dalı | 2 |
 
-Three more theses are recorded in the source under another unit of the university (business, political science, information systems), which brings the total to 11,171. Theses of the İletişim Sosyolojisi Bilim Dalı are counted under Gazetecilik Ana Bilim Dalı.
-
-</details>
-
-<details>
-<summary>Departments considered but not in the dataset</summary>
-
-- **No theses found:** Görsel İletişim Tasarımı Ana Sanat Dalı, İletişim Ana Bilim Dalı (Disiplinlerarası), İletişim Tasarımı ve Göstergebilim Ana Bilim Dalı, Medya Tasarımı Ana Sanat Dalı, Reklam Grafiği Ana Sanat Dalı, Reklam ve Stratejik Marka İletişimi Ana Bilim Dalı, Yeni Medya Ana Sanat Dalı
-- **One thesis each, not in the dataset:** İletişim Sistemleri Ana Bilim Dalı, Kurumsal İletişim Yönetimi Ana Bilim Dalı
-- **Left out as fine arts:** Görsel Sanatlar Ana Bilim Dalı, Görsel Sanatlar Ana Sanat Dalı, Görsel Sanatlar Eğitimi Ana Bilim Dalı, Görsel Sanatlar ve Görsel İletişim Tasarımı Ana Bilim Dalı
-- **Left out:** Görsel Kültür İnterdisipliner Ana Bilim Dalı
 
 </details>
 
@@ -149,7 +138,4 @@ The networks in Figures 2 and 3 can be opened in Gephi with the files in `gephi/
 
 ## Notes on reproducibility
 
-- Theses were limited to those written in institutes of social sciences (*Sosyal Bilimler Enstitüsü*). This excludes 59 of the 11,230 theses found.
 - OCR errors in the abstracts of older theses were corrected by hand before the analysis. This step is not scripted.
-- Abstracts were tokenised, lemmatised and tagged in Python with spaCy and a Turkish model (Altınok, 2023). The topic model script starts from that output.
-- Topic numbers and labels belong to the published model. A model fitted on the sample will have different topics. When refitting on the full corpus, use a regular locale such as `en_US`: this gives the same 30 topics on Windows and Linux. Under the C or POSIX locale, common on Linux servers and in containers, words such as "t.c" and "m.kemal" are split at the period. In a test with that setting, Public Relations and Organizational Communication merged into a single topic and the topic numbers shifted. `published_topics.csv` can be used to match topics by their terms.
