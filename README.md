@@ -1,6 +1,6 @@
 # Mapping Turkish Communication
 
-R scripts, sample data and figures for the article:
+R scripts, sample data and high-resolution figures for the article:
 
 > Yıldız, A. N., Kara, U. Y., Çetinkaya Yarımçam, E., & Tongarlak, N. (2026). From Institutionalization to Isolation: A Study on Communication Sciences in Türkiye. *Galatasaray Üniversitesi İleti-ş-im Dergisi*, 45, 7–36. https://doi.org/10.16878/gsuilet.2023272
 
@@ -65,7 +65,7 @@ labelTopics(stm_model, n = 7)
 
 ## Figures
 
-The figures are in `plots/`, numbered as in the article.
+High-resolution figures are in `plots/`, numbered as in the article.
 
 | File | Content |
 |---|---|
