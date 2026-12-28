@@ -1,0 +1,10 @@
+# full data and outputs stay local
+data/full/
+output/
+
+# R session files (an .RData can contain the full data)
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+Rplots.pdf
