@@ -1,6 +1,6 @@
 # Mapping Turkish Communication
 
-R scripts, sample data and high-resolution figures for the article:
+R scripts, sample data and figures for the article:
 
 > Yıldız, A. N., Kara, U. Y., Çetinkaya Yarımçam, E., & Tongarlak, N. (2026). From Institutionalization to Isolation: A Study on Communication Sciences in Türkiye. *Galatasaray Üniversitesi İleti-ş-im Dergisi*, 45, 7–36. https://doi.org/10.16878/gsuilet.2023272
 
@@ -44,7 +44,7 @@ The scripts were tested with R 4.3.3. The published topic model was fitted with 
 | `scholars_research_areas_sample.csv` | Self-reported research areas, without names or contact details | 400 | 2,102 |
 | `scholars_education_sample.csv` | Department of each degree. The three degrees were sampled separately, so rows do not describe the same person | 400 per degree | 2,102 |
 | `theses_sample.csv` | Turkish-language theses: bibliographic data, keywords, and Turkish and English abstracts | 4,000 | 11,171 (9,510 in the topic model) |
-| `theses_spacy_parsed_sample.csv` | Nouns, adjectives and proper nouns in the abstracts of the sampled theses, with lemmas | 4,000 theses | 9,510 theses |
+| `theses_spacy_parsed_sample.csv` | Tokens of the Turkish abstracts of the sampled theses, with lemmas and part-of-speech tags | 4,000 theses | 9,510 theses |
 | `stopwords_tr.csv` | Stopwords used in the topic model | complete | |
 | `published_topics.csv` | The 30 topics of the published model: label, proportion, top terms and FREX terms | complete | |
 
@@ -65,17 +65,17 @@ labelTopics(stm_model, n = 7)
 
 ## Figures
 
-High-resolution versions are in `plots/`. File numbers differ from the numbers in the article.
+The figures are in `plots/`, numbered as in the article.
 
-| File | In the article |
+| File | Content |
 |---|---|
 | `figure_1_university_type.png` | Figure 1 |
-| `figure_3_research_areas_co_occurence.png` | Figure 2 |
-| `figure_4_dissertations.png` | Not in the article: cumulative number of theses by year |
-| `figure_5_keyword_co_occurence_35.png` | Figure 3 |
-| `figure_6_labeled topics.png` | Table 4, all 30 topics |
-| `figure_7_topic correlation_network.png` | Figure 4 |
-| `figure_8_topic_proportions_by_branches_1.png`, `_2.png` | Table 5, all 30 topics |
+| `figure_2_research_areas_co_occurrence.png` | Figure 2 |
+| `figure_3_keyword_co_occurrence.png` | Figure 3 |
+| `figure_4_topic_correlation_network.png` | Figure 4 |
+| `table_4_all_topics.png` | Table 4, extended to all 30 topics |
+| `table_5_all_topics_1.png`, `table_5_all_topics_2.png` | Table 5, extended to all 30 topics |
+| `supplementary_theses_by_year.png` | Cumulative number of theses by year (not in the article) |
 
 The networks in Figures 2 and 3 can be opened in Gephi with the files in `gephi/`. They were built from the full dataset.
 
