@@ -52,6 +52,74 @@ The thesis records are public at the CoHE Thesis Centre and can be looked up the
 
 Sources: [CoHE statistics](https://istatistik.yok.gov.tr/) (faculties and departments), [CoHE Academic](https://akademik.yok.gov.tr/) (scholars), [CoHE Thesis Centre](https://tez.yok.gov.tr/UlusalTezMerkezi/) (theses).
 
+### Departments covered by the thesis dataset
+
+The theses were found by searching the CoHE Thesis Centre by department (*ana bilim dalı* or *ana sanat dalı*).
+
+<details>
+<summary>Departments and number of theses in the full dataset</summary>
+
+| Department | Theses |
+|---|---|
+| Halkla İlişkiler ve Tanıtım Ana Bilim Dalı | 2,445 |
+| Radyo Televizyon ve Sinema Ana Bilim Dalı | 2,182 |
+| Gazetecilik Ana Bilim Dalı | 1,953 |
+| İletişim Bilimleri Ana Bilim Dalı | 1,186 |
+| Halkla İlişkiler Ana Bilim Dalı | 493 |
+| İletişim Ana Bilim Dalı | 483 |
+| Halkla İlişkiler ve Reklamcılık Ana Bilim Dalı | 280 |
+| Radyo Televizyon Ana Bilim Dalı | 275 |
+| Kültürel Çalışmalar Ana Bilim Dalı | 216 |
+| Medya ve Kültürel Çalışmalar Ana Bilim Dalı | 215 |
+| Kültürel İncelemeler Ana Bilim Dalı | 147 |
+| Medya ve İletişim Sistemleri Ana Bilim Dalı | 122 |
+| Reklamcılık Ana Bilim Dalı | 112 |
+| Görsel İletişim Tasarımı Ana Bilim Dalı | 104 |
+| İletişim ve Toplumsal Dönüşüm Ana Bilim Dalı | 91 |
+| İletişim Tasarımı ve Yönetimi Ana Bilim Dalı | 84 |
+| Gazetecilik ve Halkla İlişkiler Ana Bilim Dalı | 74 |
+| Medya ve İletişim Çalışmaları Ana Bilim Dalı | 69 |
+| Reklamcılık ve Halkla İlişkiler Ana Bilim Dalı | 64 |
+| Görsel Kültür Ana Bilim Dalı | 63 |
+| Reklamcılık ve Marka İletişimi Yönetimi Ana Bilim Dalı | 61 |
+| İletişim ve Tasarım Ana Sanat Dalı | 57 |
+| İletişim Tasarımı ve Bilişim Teknolojileri Ana Bilim Dalı | 57 |
+| İletişim Sanatları Ana Bilim Dalı | 47 |
+| Yeni Medya ve Gazetecilik Ana Bilim Dalı | 43 |
+| Yeni Medya Ana Bilim Dalı | 36 |
+| Medya Çalışmaları Ana Bilim Dalı | 34 |
+| İletişim Tasarımı Ana Bilim Dalı | 30 |
+| Medya ve İletişim Ana Bilim Dalı | 30 |
+| İletişim Çalışmaları Ana Bilim Dalı | 19 |
+| İletişim ve Tasarım Ana Bilim Dalı | 15 |
+| Medya ve Görsel Çalışmalar Ana Bilim Dalı | 14 |
+| İletişim Sosyolojisi Ana Bilim Dalı | 12 |
+| Medya ve İletişim Yönetimi Ana Bilim Dalı | 11 |
+| İletişim Yönetimi Ana Bilim Dalı | 9 |
+| Yeni Medya İletişim ve Habercilik Ana Bilim Dalı | 8 |
+| Kurumsal İletişim ve Halkla İlişkiler Yönetimi Ana Bilim Dalı | 5 |
+| Kurumsal İletişim Ana Bilim Dalı | 5 |
+| Uluslararası Medya Çalışmaları Ana Bilim Dalı | 4 |
+| İletişim Tasarımı ve Medya Ana Bilim Dalı | 4 |
+| Yeni Medya ve İletişim Ana Bilim Dalı | 3 |
+| Reklamcılık ve Tanıtım Ana Bilim Dalı | 2 |
+| İletişim Araştırmaları Ana Bilim Dalı | 2 |
+| Radyo Televizyon ve Sinema Ana Sanat Dalı | 2 |
+
+Three more theses are recorded in the source under another unit of the university (business, political science, information systems), which brings the total to 11,171. Theses of the İletişim Sosyolojisi Bilim Dalı are counted under Gazetecilik Ana Bilim Dalı.
+
+</details>
+
+<details>
+<summary>Departments considered but not in the dataset</summary>
+
+- **No theses found:** Görsel İletişim Tasarımı Ana Sanat Dalı, İletişim Ana Bilim Dalı (Disiplinlerarası), İletişim Tasarımı ve Göstergebilim Ana Bilim Dalı, Medya Tasarımı Ana Sanat Dalı, Reklam Grafiği Ana Sanat Dalı, Reklam ve Stratejik Marka İletişimi Ana Bilim Dalı, Yeni Medya Ana Sanat Dalı
+- **One thesis each, not in the dataset:** İletişim Sistemleri Ana Bilim Dalı, Kurumsal İletişim Yönetimi Ana Bilim Dalı
+- **Left out as fine arts:** Görsel Sanatlar Ana Bilim Dalı, Görsel Sanatlar Ana Sanat Dalı, Görsel Sanatlar Eğitimi Ana Bilim Dalı, Görsel Sanatlar ve Görsel İletişim Tasarımı Ana Bilim Dalı
+- **Left out:** Görsel Kültür İnterdisipliner Ana Bilim Dalı
+
+</details>
+
 ## Published topic model
 
 `models/stm_model_published.rds` is the topic model reported in the article. It was fitted on the full corpus and holds the vocabulary, the word probabilities of the 30 topics, and the topic proportions of 9,506 theses. It contains no titles, names or abstracts. The proportions and terms in Table 4 can be read directly from it:
